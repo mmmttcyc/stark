@@ -1,0 +1,336 @@
+Metadata-Version: 2.4
+Name: starkos-desktop
+Version: 1.0.0
+Summary: نظام تشغيل ذكي بالذكاء الاصطناعي للحاسوب
+Home-page: https://github.com/starkos/starkos-desktop
+Author: StarkOS Team
+Author-email: info@starkos.ai
+Project-URL: Bug Reports, https://github.com/starkos/starkos-desktop/issues
+Project-URL: Source, https://github.com/starkos/starkos-desktop
+Project-URL: Documentation, https://docs.starkos.ai
+Keywords: ai,desktop,automation,arabic,nlp,computer-vision,voice-assistant
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: End Users/Desktop
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Topic :: Desktop Environment
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Classifier: Topic :: Software Development :: User Interfaces
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: PyQt5>=5.15.0
+Requires-Dist: requests>=2.28.0
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: Pillow>=9.0.0
+Requires-Dist: opencv-python>=4.6.0
+Requires-Dist: selenium>=4.5.0
+Requires-Dist: psutil>=5.9.0
+Requires-Dist: schedule>=1.2.0
+Requires-Dist: python-dotenv>=0.20.0
+Requires-Dist: pytest>=7.1.0
+Requires-Dist: pytest-qt>=4.1.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.1.0; extra == "dev"
+Requires-Dist: pytest-qt>=4.1.0; extra == "dev"
+Requires-Dist: black>=22.0.0; extra == "dev"
+Requires-Dist: flake8>=5.0.0; extra == "dev"
+Provides-Extra: ai
+Requires-Dist: transformers>=4.21.0; extra == "ai"
+Requires-Dist: torch>=1.12.0; extra == "ai"
+Requires-Dist: whisper>=1.0; extra == "ai"
+Requires-Dist: pytesseract>=0.3.10; extra == "ai"
+Provides-Extra: full
+Requires-Dist: transformers>=4.21.0; extra == "full"
+Requires-Dist: torch>=1.12.0; extra == "full"
+Requires-Dist: whisper>=1.0; extra == "full"
+Requires-Dist: pytesseract>=0.3.10; extra == "full"
+Requires-Dist: playwright>=1.25.0; extra == "full"
+Requires-Dist: llama-cpp-python; extra == "full"
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: project-url
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# StarkOS Desktop 🚀
+
+**نظام تشغيل ذكي بالذكاء الاصطناعي للحاسوب**
+
+StarkOS Desktop هو نظام تشغيل ذكي متقدم يستخدم أحدث تقنيات الذكاء الاصطناعي لتوفير تجربة تفاعلية طبيعية باللغة العربية. يمكن للنظام فهم الأوامر الصوتية والنصية، تحليل الشاشة، وتنفيذ مهام الأتمتة المعقدة.
+
+## ✨ المميزات الرئيسية
+
+### 🧠 ذكاء اصطناعي متقدم
+- **Llama 3.2** للرؤية الحاسوبية والمهام متعددة الوسائط
+- **DeepSeek-R1** للمعالجة اللغوية المعقدة والاستدلال
+- **معالجة اللغة العربية** بدقة عالية
+- **تعلم من التفاعلات** وتحسين الأداء تلقائياً
+
+### 👁️ رؤية حاسوبية متطورة
+- **تحليل الشاشة** في الوقت الفعلي
+- **استخراج النص (OCR)** باللغتين العربية والإنجليزية
+- **كشف الكائنات** والعناصر في الواجهة
+- **مراقبة التغييرات** التلقائية
+
+### 🎤 معالجة صوتية ذكية
+- **التعرف على الكلام** العربي بدقة عالية
+- **تحويل النص إلى كلام** بأصوات طبيعية
+- **كلمة التنشيط** القابلة للتخصيص
+- **معالجة الأوامر الصوتية** المعقدة
+
+### 🤖 أتمتة شاملة مع n8n
+- **ربط مع n8n** لتنفيذ مهام الأتمتة المعقدة
+- **طلب الطعام** من التطبيقات المختلفة
+- **حجز المواعيد** الطبية والخدمية
+- **إنشاء الحسابات** على المنصات المختلفة
+- **أتمتة المهام** على المواقع الإلكترونية
+
+### 🧠 ذاكرة ذكية
+- **حفظ التفاعلات** والتعلم منها
+- **تفضيلات المستخدم** الشخصية
+- **أنماط الاستخدام** المتعلمة
+- **إحصائيات مفصلة** للأداء
+
+## 🛠️ التثبيت والإعداد
+
+### المتطلبات الأساسية
+
+```bash
+# Python 3.8 أو أحدث
+python --version
+
+# Node.js (لـ n8n)
+node --version
+npm --version
+
+# Git
+git --version
+```
+
+### التثبيت السريع
+
+1. **استنساخ المشروع:**
+```bash
+git clone https://github.com/starkos/starkos-desktop.git
+cd starkos-desktop
+```
+
+2. **إنشاء بيئة افتراضية:**
+```bash
+python -m venv starkos_env
+source starkos_env/bin/activate  # Linux/Mac
+# أو
+starkos_env\\Scripts\\activate  # Windows
+```
+
+3. **تثبيت المتطلبات الأساسية:**
+```bash
+pip install -r requirements.txt
+```
+
+4. **تثبيت n8n:**
+```bash
+npm install -g n8n
+```
+
+5. **تشغيل التطبيق:**
+```bash
+python src/main.py
+```
+
+### التثبيت المتقدم (مع نماذج الذكاء الاصطناعي)
+
+```bash
+# تثبيت المتطلبات المتقدمة
+pip install -e .[ai]
+
+# أو التثبيت الكامل
+pip install -e .[full]
+```
+
+## 🚀 الاستخدام
+
+### البدء السريع
+
+1. **تشغيل التطبيق:**
+```bash
+python src/main.py
+```
+
+2. **تفعيل الخدمات:**
+   - اضغط على زر "تشغيل" في واجهة الحالة
+   - انتظر حتى تصبح جميع الخدمات خضراء
+
+3. **إرسال أول أمر:**
+   - اكتب في صندوق المحادثة: "التقط لقطة شاشة"
+   - أو استخدم الأوامر الصوتية بعد قول "ستارك"
+
+### أمثلة على الأوامر
+
+#### أوامر الرؤية الحاسوبية
+```
+"التقط لقطة شاشة"
+"حلل ما على الشاشة"
+"اقرأ النص الموجود على الشاشة"
+"راقب تغييرات الشاشة"
+```
+
+#### أوامر الأتمتة
+```
+"اطلب لي بيتزا من تطبيق طلبات"
+"احجز لي موعد عند الطبيب"
+"أنشئ لي حساب على انستغرام"
+"أرسل رسالة إلى أحمد"
+```
+
+#### أوامر النظام
+```
+"ما هي حالة النظام؟"
+"أظهر الإحصائيات"
+"احفظ البيانات"
+"صدر الذاكرة"
+```
+
+## 📁 هيكل المشروع
+
+```
+starkos_desktop_app/
+├── src/
+│   ├── main.py                 # نقطة البداية
+│   ├── core/
+│   │   └── app_manager.py      # مدير التطبيق الرئيسي
+│   ├── services/
+│   │   ├── nlp_service.py      # معالجة اللغة الطبيعية
+│   │   ├── vision_service.py   # الرؤية الحاسوبية
+│   │   ├── audio_service.py    # معالجة الصوت
+│   │   ├── automation_service.py # الأتمتة مع n8n
+│   │   └── memory_service.py   # الذاكرة وقاعدة البيانات
+│   └── ui/
+│       ├── main_window.py      # النافذة الرئيسية
+│       └── widgets/
+│           ├── chat_widget.py  # ويدجت المحادثة
+│           ├── status_widget.py # ويدجت الحالة
+│           └── vision_widget.py # ويدجت الرؤية
+├── data/                       # قاعدة البيانات والملفات
+├── requirements.txt            # المتطلبات
+├── setup.py                   # إعداد التثبيت
+└── README.md                  # هذا الملف
+```
+
+## ⚙️ الإعداد المتقدم
+
+### إعداد نماذج الذكاء الاصطناعي
+
+1. **تحميل نماذج Llama 3.2:**
+```bash
+# سيتم إضافة تعليمات التحميل
+```
+
+2. **إعداد DeepSeek-R1:**
+```bash
+# سيتم إضافة تعليمات الإعداد
+```
+
+3. **إعداد نماذج الصوت العربية:**
+```bash
+# تثبيت Whisper للتعرف على الكلام
+pip install openai-whisper
+
+# تثبيت Tesseract للـ OCR
+# Linux: sudo apt-get install tesseract-ocr tesseract-ocr-ara
+# Windows: تحميل من https://github.com/UB-Mannheim/tesseract/wiki
+```
+
+### إعداد n8n
+
+1. **تشغيل n8n:**
+```bash
+n8n start
+```
+
+2. **الوصول إلى واجهة n8n:**
+   - افتح المتصفح على: http://localhost:5678
+   - أنشئ حساب جديد
+   - استورد workflows من مجلد `n8n_workflows/`
+
+## 🔧 استكشاف الأخطاء
+
+### مشاكل شائعة
+
+1. **خطأ في تثبيت PyQt5:**
+```bash
+# Linux
+sudo apt-get install python3-pyqt5
+
+# Windows
+pip install PyQt5 --no-cache-dir
+```
+
+2. **خطأ في تثبيت PyAudio:**
+```bash
+# Linux
+sudo apt-get install portaudio19-dev python3-pyaudio
+
+# Windows
+pip install pipwin
+pipwin install pyaudio
+```
+
+3. **خطأ في الاتصال بـ n8n:**
+   - تأكد من تشغيل n8n على المنفذ 5678
+   - تحقق من إعدادات الجدار الناري
+
+## 📊 الأداء والإحصائيات
+
+يوفر StarkOS إحصائيات مفصلة عن:
+- **معدل نجاح الأوامر**
+- **متوسط وقت الاستجابة**
+- **عدد التفاعلات اليومية**
+- **استخدام الذاكرة**
+- **حالة الخدمات**
+
+## 🤝 المساهمة
+
+نرحب بمساهماتكم! يرجى:
+
+1. Fork المشروع
+2. إنشاء branch جديد للميزة
+3. Commit التغييرات
+4. Push إلى Branch
+5. إنشاء Pull Request
+
+## 📄 الترخيص
+
+هذا المشروع مرخص تحت رخصة MIT - انظر ملف [LICENSE](LICENSE) للتفاصيل.
+
+## 🆘 الدعم
+
+- **الوثائق:** [docs.starkos.ai](https://docs.starkos.ai)
+- **المجتمع:** [community.starkos.ai](https://community.starkos.ai)
+- **البريد الإلكتروني:** support@starkos.ai
+- **GitHub Issues:** [github.com/starkos/starkos-desktop/issues](https://github.com/starkos/starkos-desktop/issues)
+
+## 🙏 شكر خاص
+
+- **Llama Team** لنماذج Llama المتقدمة
+- **DeepSeek** لنماذج الاستدلال القوية
+- **n8n Team** لمنصة الأتمتة الرائعة
+- **OpenAI** لنماذج Whisper
+- **مجتمع المطورين العرب** للدعم والمساهمات
+
+---
+
+**StarkOS Desktop** - حيث يلتقي الذكاء الاصطناعي بالتجربة العربية الأصيلة 🇸🇦✨
+

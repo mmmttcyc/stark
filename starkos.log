@@ -1,0 +1,212 @@
+2025-08-29 16:09:36,224 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 16:09:36,254 - src.core.app_manager - INFO - --- بدء تهيئة الأنظمة من المسار: C:\starkos_desktop_app ---
+2025-08-29 16:09:36,258 - src.services.audio_service - INFO - تم تهيئة خدمة الصوت والكلام
+2025-08-29 16:09:36,915 - __main__ - INFO - ✅ تم إطلاق الواجهة الرسومية بنجاح.
+2025-08-29 16:09:36,916 - src.services.memory_service - INFO - تم تهيئة خدمة الذاكرة
+2025-08-29 16:09:36,917 - src.services.vision_service - INFO - بدء تحميل نموذج الرؤية من: C:\starkos_desktop_app\models\ggml-model-q4_k.gguf
+2025-08-29 16:09:41,225 - src.services.vision_service - INFO - ✅ نموذج الرؤية (LLaVA) جاهز!
+2025-08-29 16:09:41,599 - src.services.audio_service - INFO - تم تحميل نماذج الذكاء الاصطناعي للصوت (محاكاة)
+2025-08-29 16:09:41,599 - src.services.audio_service - INFO - تم تشغيل خدمة الصوت والكلام
+2025-08-29 16:09:41,600 - src.services.memory_service - ERROR - خطأ في إنشاء الاتصال: unable to open database file
+2025-08-29 16:09:41,600 - src.services.memory_service - ERROR - خطأ في تشغيل خدمة الذاكرة: unable to open database file
+2025-08-29 16:09:41,601 - src.core.app_manager - INFO - بدء تحميل العقل المفكر من: C:\starkos_desktop_app\models\Meta-Llama-3-8B-Instruct.Q4_K_M.gguf
+2025-08-29 16:09:55,018 - src.core.app_manager - INFO - ✅ StarkOS جاهز ومنطلق!
+2025-08-29 16:10:51,878 - src.core.app_manager - ERROR - فشل في تنفيذ المهمة: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 83, in _execute_command_flow
+    if 'error' in screen_result: raise Exception(screen_result['error'])
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+2025-08-29 16:11:07,272 - src.core.app_manager - ERROR - فشل في تنفيذ المهمة: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 83, in _execute_command_flow
+    if 'error' in screen_result: raise Exception(screen_result['error'])
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+2025-08-29 16:11:13,890 - src.core.app_manager - ERROR - فشل في تنفيذ المهمة: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 83, in _execute_command_flow
+    if 'error' in screen_result: raise Exception(screen_result['error'])
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+2025-08-29 16:12:41,635 - src.ui.main_window - INFO - إيقاف الأنظمة قبل الخروج...
+2025-08-29 16:12:41,636 - src.core.app_manager - INFO - إيقاف الأنظمة...
+2025-08-29 16:12:41,636 - src.services.memory_service - INFO - تم حفظ الذاكرة المؤقتة
+2025-08-29 16:12:41,637 - src.services.memory_service - INFO - تم إيقاف خدمة الذاكرة
+2025-08-29 16:12:41,637 - src.services.audio_service - INFO - تم إيقاف الاستماع
+2025-08-29 16:17:20,857 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 16:17:20,880 - src.core.app_manager - INFO - --- بدء تهيئة الأنظمة من المسار: C:\starkos_desktop_app ---
+2025-08-29 16:17:20,883 - src.services.audio_service - INFO - تم تهيئة خدمة الصوت والكلام
+2025-08-29 16:17:22,266 - __main__ - INFO - ✅ تم إطلاق الواجهة الرسومية بنجاح.
+2025-08-29 16:17:22,267 - src.services.vision_service - INFO - بدء تحميل نموذج الرؤية من: C:\starkos_desktop_app\models\ggml-model-q4_k.gguf
+2025-08-29 16:17:29,235 - src.services.vision_service - INFO - ✅ نموذج الرؤية (LLaVA) جاهز!
+2025-08-29 16:17:29,588 - src.services.audio_service - INFO - تم تحميل نماذج الذكاء الاصطناعي للصوت (محاكاة)
+2025-08-29 16:17:29,588 - src.services.audio_service - INFO - تم تشغيل خدمة الصوت والكلام
+2025-08-29 16:17:29,594 - src.services.memory_service - INFO - تم إنشاء الاتصال بقاعدة البيانات في: C:\starkos_desktop_app\data\starkos_memory.db
+2025-08-29 16:17:29,617 - src.services.memory_service - INFO - تم التحقق من جداول قاعدة البيانات.
+2025-08-29 16:17:29,617 - src.services.memory_service - INFO - ✅ خدمة الذاكرة جاهزة ومتصلة بقاعدة البيانات.
+2025-08-29 16:17:29,617 - src.core.app_manager - INFO - بدء تحميل العقل المفكر من: C:\starkos_desktop_app\models\Meta-Llama-3-8B-Instruct.Q4_K_M.gguf
+2025-08-29 16:17:43,574 - src.core.app_manager - INFO - ✅ StarkOS جاهز ومنطلق!
+2025-08-29 16:17:56,350 - src.core.app_manager - ERROR - فشل في تنفيذ المهمة: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 83, in _execute_command_flow
+    if 'error' in screen_result: raise Exception(screen_result['error'])
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+2025-08-29 16:18:01,189 - src.core.app_manager - ERROR - فشل في تنفيذ المهمة: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 83, in _execute_command_flow
+    if 'error' in screen_result: raise Exception(screen_result['error'])
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+2025-08-29 16:19:30,020 - src.core.app_manager - ERROR - فشل في تنفيذ المهمة: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 83, in _execute_command_flow
+    if 'error' in screen_result: raise Exception(screen_result['error'])
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: Invalid chat handler: llava-1-5 (valid formats: ['llama-2', 'llama-3', 'alpaca', 'qwen', 'vicuna', 'oasst_llama', 'baichuan-2', 'baichuan', 'openbuddy', 'redpajama-incite', 'snoozy', 'phind', 'intel', 'open-orca', 'mistrallite', 'zephyr', 'pygmalion', 'chatml', 'mistral-instruct', 'chatglm3', 'openchat', 'saiga', 'gemma', 'functionary', 'functionary-v2', 'functionary-v1', 'chatml-function-calling'])
+2025-08-29 16:19:33,207 - src.ui.main_window - INFO - إيقاف الأنظمة قبل الخروج...
+2025-08-29 16:19:33,207 - src.core.app_manager - INFO - إيقاف الأنظمة...
+2025-08-29 16:19:33,218 - src.services.memory_service - INFO - تم إغلاق الاتصال بقاعدة البيانات.
+2025-08-29 16:19:33,218 - src.services.audio_service - INFO - تم إيقاف الاستماع
+2025-08-29 16:25:10,338 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 16:25:10,411 - src.core.app_manager - INFO - --- بدء تهيئة الأنظمة من المسار: C:\starkos_desktop_app ---
+2025-08-29 16:25:10,417 - src.services.audio_service - INFO - تم تهيئة خدمة الصوت والكلام
+2025-08-29 16:25:10,426 - src.services.vision_service - INFO - بدء تحميل نموذج الرؤية من: C:\starkos_desktop_app\models\ggml-model-q4_k.gguf
+2025-08-29 16:25:11,641 - __main__ - INFO - ✅ تم إطلاق الواجهة الرسومية بنجاح.
+2025-08-29 16:25:19,076 - src.services.vision_service - INFO - ✅ نموذج الرؤية (LLaVA) جاهز!
+2025-08-29 16:25:19,512 - src.services.audio_service - INFO - تم تحميل نماذج الذكاء الاصطناعي للصوت (محاكاة)
+2025-08-29 16:25:19,512 - src.services.audio_service - INFO - تم تشغيل خدمة الصوت والكلام
+2025-08-29 16:25:19,516 - src.services.memory_service - INFO - تم إنشاء الاتصال بقاعدة البيانات في: C:\starkos_desktop_app\data\starkos_memory.db
+2025-08-29 16:25:19,526 - src.services.memory_service - INFO - تم التحقق من جداول قاعدة البيانات.
+2025-08-29 16:25:19,527 - src.services.memory_service - INFO - ✅ خدمة الذاكرة جاهزة ومتصلة بقاعدة البيانات.
+2025-08-29 16:25:19,527 - src.core.app_manager - INFO - بدء تحميل العقل المفكر من: C:\starkos_desktop_app\models\Meta-Llama-3-8B-Instruct.Q4_K_M.gguf
+2025-08-29 16:25:32,113 - src.core.app_manager - INFO - ✅ StarkOS جاهز ومنطلق!
+2025-08-29 16:25:35,346 - src.services.vision_service - INFO - إرسال صورة الشاشة إلى LLaVA للتحليل...
+2025-08-29 16:25:43,251 - src.services.vision_service - INFO - تم استلام وصف الشاشة بنجاح.
+2025-08-29 16:26:35,560 - src.services.vision_service - INFO - إرسال صورة الشاشة إلى LLaVA للتحليل...
+2025-08-29 16:26:39,588 - src.services.vision_service - INFO - تم استلام وصف الشاشة بنجاح.
+2025-08-29 16:29:52,109 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 16:29:52,159 - src.core.app_manager - INFO - --- بدء تهيئة الأنظمة من المسار: C:\starkos_desktop_app ---
+2025-08-29 16:29:52,179 - src.services.audio_service - INFO - تم تهيئة خدمة الصوت والكلام
+2025-08-29 16:29:52,188 - src.services.vision_service - INFO - بدء تحميل نموذج الرؤية من: C:\starkos_desktop_app\models\ggml-model-q4_k.gguf
+2025-08-29 16:29:53,518 - __main__ - INFO - ✅ تم إطلاق الواجهة الرسومية بنجاح.
+2025-08-29 16:29:59,933 - src.services.vision_service - INFO - ✅ نموذج الرؤية (LLaVA) جاهز!
+2025-08-29 16:30:00,421 - src.services.audio_service - INFO - تم تحميل نماذج الذكاء الاصطناعي للصوت (محاكاة)
+2025-08-29 16:30:00,422 - src.services.audio_service - INFO - تم تشغيل خدمة الصوت والكلام
+2025-08-29 16:30:00,431 - src.services.memory_service - INFO - تم إنشاء الاتصال بقاعدة البيانات في: C:\starkos_desktop_app\data\starkos_memory.db
+2025-08-29 16:30:00,452 - src.services.memory_service - INFO - تم التحقق من جداول قاعدة البيانات.
+2025-08-29 16:30:00,452 - src.services.memory_service - INFO - ✅ خدمة الذاكرة جاهزة ومتصلة بقاعدة البيانات.
+2025-08-29 16:30:00,453 - src.core.app_manager - INFO - بدء تحميل العقل المفكر من: C:\starkos_desktop_app\models\Meta-Llama-3-8B-Instruct.Q4_K_M.gguf
+2025-08-29 16:30:17,904 - src.core.app_manager - INFO - ✅ StarkOS جاهز ومنطلق!
+2025-08-29 16:30:26,517 - src.services.vision_service - INFO - إرسال صورة الشاشة إلى LLaVA للتحليل...
+2025-08-29 16:30:33,913 - src.services.vision_service - INFO - تم استلام وصف الشاشة بنجاح.
+2025-08-29 16:34:18,435 - src.core.app_manager - ERROR - فشل في تنفيذ المهمة: Extra data: line 6 column 1 (char 218)
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 86, in _execute_command_flow
+    reasoning = self.get_reasoning_model()
+                  ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 106, in _create_plan
+    # ...
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\json\decoder.py", line 348, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 6 column 1 (char 218)
+2025-08-29 16:41:12,265 - src.ui.main_window - INFO - إيقاف الأنظمة قبل الخروج...
+2025-08-29 16:41:12,266 - src.core.app_manager - INFO - إيقاف الأنظمة...
+2025-08-29 16:41:12,280 - src.services.memory_service - INFO - تم إغلاق الاتصال بقاعدة البيانات.
+2025-08-29 16:41:12,281 - src.services.audio_service - INFO - تم إيقاف الاستماع
+2025-08-29 16:45:09,129 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 16:45:09,158 - src.core.app_manager - INFO - --- بدء تهيئة الأنظمة من المسار: C:\starkos_desktop_app ---
+2025-08-29 16:45:09,159 - src.services.audio_service - INFO - تم تهيئة خدمة الصوت والكلام
+2025-08-29 16:45:10,317 - __main__ - INFO - ✅ تم إطلاق الواجهة الرسومية بنجاح.
+2025-08-29 16:45:10,324 - src.services.vision_service - WARNING - تحذير: Tesseract OCR غير موجود أو ليس في الـ PATH. مهارة 'click_on_text' قد لا تعمل.
+2025-08-29 16:45:10,674 - src.services.audio_service - INFO - تم تحميل نماذج الذكاء الاصطناعي للصوت (محاكاة)
+2025-08-29 16:45:10,674 - src.services.audio_service - INFO - تم تشغيل خدمة الصوت والكلام
+2025-08-29 16:45:10,679 - src.services.memory_service - INFO - تم إنشاء الاتصال بقاعدة البيانات في: C:\starkos_desktop_app\data\starkos_memory.db
+2025-08-29 16:45:10,689 - src.services.memory_service - INFO - تم التحقق من جداول قاعدة البيانات.
+2025-08-29 16:45:10,689 - src.services.memory_service - INFO - ✅ خدمة الذاكرة جاهزة ومتصلة بقاعدة البيانات.
+2025-08-29 16:45:10,690 - src.core.app_manager - INFO - ✅ StarkOS جاهز ومنطلق!
+2025-08-29 16:46:18,425 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 16:46:18,443 - src.core.app_manager - INFO - --- بدء تهيئة الأنظمة من المسار: C:\starkos_desktop_app ---
+2025-08-29 16:46:18,443 - src.services.audio_service - INFO - تم تهيئة خدمة الصوت والكلام
+2025-08-29 16:46:19,176 - __main__ - INFO - ✅ تم إطلاق الواجهة الرسومية بنجاح.
+2025-08-29 16:46:19,179 - src.services.vision_service - WARNING - تحذير: Tesseract OCR غير موجود أو ليس في الـ PATH. مهارة 'click_on_text' قد لا تعمل.
+2025-08-29 16:46:19,252 - src.services.audio_service - INFO - تم تحميل نماذج الذكاء الاصطناعي للصوت (محاكاة)
+2025-08-29 16:46:19,253 - src.services.audio_service - INFO - تم تشغيل خدمة الصوت والكلام
+2025-08-29 16:46:19,253 - src.services.memory_service - INFO - تم إنشاء الاتصال بقاعدة البيانات في: C:\starkos_desktop_app\data\starkos_memory.db
+2025-08-29 16:46:19,259 - src.services.memory_service - INFO - تم التحقق من جداول قاعدة البيانات.
+2025-08-29 16:46:19,260 - src.services.memory_service - INFO - ✅ خدمة الذاكرة جاهزة ومتصلة بقاعدة البيانات.
+2025-08-29 16:46:19,260 - src.core.app_manager - INFO - ✅ StarkOS جاهز ومنطلق!
+2025-08-29 16:48:36,563 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 16:48:36,592 - src.core.app_manager - INFO - --- بدء تهيئة الأنظمة من المسار: C:\starkos_desktop_app ---
+2025-08-29 16:48:36,594 - src.services.audio_service - INFO - تم تهيئة خدمة الصوت والكلام
+2025-08-29 16:48:37,422 - __main__ - INFO - ✅ تم إطلاق الواجهة الرسومية بنجاح.
+2025-08-29 16:48:37,425 - src.services.vision_service - WARNING - تحذير: Tesseract OCR غير موجود أو ليس في الـ PATH. مهارة 'click_on_text' قد لا تعمل.
+2025-08-29 16:48:37,766 - src.services.audio_service - INFO - تم تحميل نماذج الذكاء الاصطناعي للصوت (محاكاة)
+2025-08-29 16:48:37,766 - src.services.audio_service - INFO - تم تشغيل خدمة الصوت والكلام
+2025-08-29 16:48:37,767 - src.services.memory_service - INFO - تم إنشاء الاتصال بقاعدة البيانات في: C:\starkos_desktop_app\data\starkos_memory.db
+2025-08-29 16:48:37,773 - src.services.memory_service - INFO - تم التحقق من جداول قاعدة البيانات.
+2025-08-29 16:48:37,774 - src.services.memory_service - INFO - ✅ خدمة الذاكرة جاهزة ومتصلة بقاعدة البيانات.
+2025-08-29 16:48:37,774 - src.core.app_manager - INFO - بدء تحميل العقل المفكر من: C:\starkos_desktop_app\models\Meta-Llama-3-8B-Instruct.Q4_K_M.gguf
+2025-08-29 16:48:43,446 - src.core.app_manager - INFO - ✅ StarkOS جاهز ومنطلق!
+2025-08-29 16:48:53,828 - src.services.vision_service - INFO - محاولة تحميل نموذج الرؤية من: C:\starkos_desktop_app\models\ggml-model-q4_k.gguf
+2025-08-29 16:49:03,478 - src.services.vision_service - INFO - إرسال صورة الشاشة إلى LLaVA للتحليل...
+2025-08-29 16:49:10,336 - src.services.vision_service - INFO - تم تحرير نموذج الرؤية من الذاكرة.
+2025-08-29 16:50:09,981 - src.core.app_manager - ERROR - فشل في تنفيذ المهمة: Extra data: line 1 column 105 (char 104)
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 95, in _execute_command_flow
+    plan_result = self._create_plan(command, desc_result['description'])
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 121, in _create_plan
+    return {"plan": json.loads(output['choices'][0]['text'])}
+                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\json\decoder.py", line 348, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 105 (char 104)
+2025-08-29 16:53:12,250 - src.ui.main_window - INFO - إيقاف الأنظمة قبل الخروج...
+2025-08-29 16:53:12,261 - src.services.memory_service - INFO - تم إغلاق الاتصال بقاعدة البيانات.
+2025-08-29 16:53:12,262 - src.services.audio_service - INFO - تم إيقاف الاستماع
+2025-08-29 16:53:32,117 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 16:53:32,132 - root - CRITICAL - ❌ فشل كارثي في إطلاق التطبيق: QObject(parent: Optional[QObject] = None): argument 1 has unexpected type 'WindowsPath'
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\main.py", line 20, in main
+    app_manager = AppManager(project_root)
+TypeError: QObject(parent: Optional[QObject] = None): argument 1 has unexpected type 'WindowsPath'
+2025-08-29 17:06:28,781 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 17:06:28,796 - root - CRITICAL - ❌ فشل كارثي في إطلاق التطبيق: 'project_root' is an unknown keyword argument
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\main.py", line 26, in main
+    app_manager = AppManager(project_root=PROJECT_ROOT)
+TypeError: 'project_root' is an unknown keyword argument
+2025-08-29 17:08:39,974 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 17:08:39,984 - root - CRITICAL - ❌ فشل كارثي في إطلاق التطبيق: QObject(parent: Optional[QObject] = None): argument 1 has unexpected type 'WindowsPath'
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\main.py", line 26, in main
+    app_manager = AppManager(PROJECT_ROOT)
+TypeError: QObject(parent: Optional[QObject] = None): argument 1 has unexpected type 'WindowsPath'
+2025-08-29 17:09:21,484 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 17:09:21,500 - root - CRITICAL - ❌ فشل كارثي في إطلاق التطبيق: QObject(parent: Optional[QObject] = None): argument 1 has unexpected type 'WindowsPath'
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\main.py", line 26, in main
+    app_manager = AppManager(PROJECT_ROOT)
+TypeError: QObject(parent: Optional[QObject] = None): argument 1 has unexpected type 'WindowsPath'
+2025-08-29 17:13:40,272 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 17:13:40,292 - root - CRITICAL - ❌ فشل كارثي في إطلاق التطبيق: AppManager.__init__() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\main.py", line 26, in main
+    app_manager = AppManager(PROJECT_ROOT)
+TypeError: AppManager.__init__() takes 1 positional argument but 2 were given
+2025-08-29 17:17:43,420 - __main__ - INFO - --- بدء تشغيل StarkOS Desktop ---
+2025-08-29 17:17:43,438 - root - CRITICAL - ❌ فشل كارثي في إطلاق التطبيق: QObject(parent: Optional[QObject] = None): argument 1 has unexpected type 'WindowsPath'
+Traceback (most recent call last):
+  File "C:\starkos_desktop_app\src\main.py", line 26, in main
+    app_manager = AppManager(PROJECT_ROOT)
+  File "C:\starkos_desktop_app\src\core\app_manager.py", line 31, in __init__
+    super().__init__(parent)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: QObject(parent: Optional[QObject] = None): argument 1 has unexpected type 'WindowsPath'

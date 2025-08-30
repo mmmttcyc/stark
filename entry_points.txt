@@ -1,0 +1,3 @@
+[console_scripts]
+starkos = main:main
+starkos-desktop = main:main
